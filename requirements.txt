@@ -1,0 +1,13 @@
+# Dependências do projeto Porsche AI Analytics
+#
+# No Databricks, PySpark, Pandas, Matplotlib e Delta Lake já vêm no runtime.
+# openpyxl e seaborn são instalados pelas células %pip dos próprios notebooks;
+# geopandas é instalado automaticamente pelo notebook de análise geográfica.
+
+pyspark>=3.5
+delta-spark>=3.1
+pandas>=2.0
+matplotlib>=3.8
+seaborn>=0.13
+openpyxl>=3.1
+geopandas>=0.14
